@@ -1,0 +1,8 @@
+Django>=5.2
+djangorestframework
+djangorestframework-simplejwt
+psycopg2-binary 
+bs4
+selenium
+requests
+django-cors-headers

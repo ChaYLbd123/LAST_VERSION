@@ -1,0 +1,373 @@
+/* ===== POSTES TABLE STYLES ===== */
+
+.postes-table-container {
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  border: 1px solid #e5e7eb;
+  overflow: hidden;
+  margin: 20px 0;
+}
+
+.postes-table-wrapper {
+  overflow-x: auto;
+  background: white;
+}
+
+.postes-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.postes-table thead {
+  background: #f9fafb;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.postes-table th {
+  padding: 16px 24px;
+  text-align: left;
+  font-size: 12px;
+  font-weight: 600;
+  color: #6b7280;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  border-bottom: 1px solid #e5e7eb;
+  cursor: pointer;
+  user-select: none;
+  transition: background-color 0.2s ease;
+}
+
+.postes-table th:hover {
+  background: #f3f4f6;
+}
+
+.postes-table th.sortable {
+  cursor: pointer;
+}
+
+.postes-table th-header-content {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.postes-table th-icon {
+  width: 16px;
+  height: 16px;
+  color: #9ca3af;
+  transition: color 0.2s ease;
+}
+
+.postes-table th:hover .postes-table th-icon {
+  color: #6b7280;
+}
+
+.postes-table sort-icon {
+  width: 16px;
+  height: 16px;
+  color: #1e40af;
+  margin-left: 4px;
+}
+
+.postes-table tbody tr {
+  border-bottom: 1px solid #f3f4f6;
+  transition: background-color 0.15s ease;
+}
+
+.postes-table tbody tr:hover {
+  background: #f9fafb;
+}
+
+.postes-table td {
+  padding: 16px 24px;
+  vertical-align: top;
+}
+
+.postes-table cell-poste {
+  font-weight: 600;
+  color: #111827;
+  font-size: 16px;
+}
+
+.postes-table .cell-dimension {
+  color: #374151;
+  font-weight: 500;
+}
+
+.postes-table .cell-etat {
+  color: #374151;
+  font-weight: 500;
+  text-transform: capitalize;
+}
+
+.postes-table cell-capacite {
+  color: #374151;
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.postes-table capacite-line {
+  display: block;
+  margin-bottom: 4px;
+}
+
+.postes-table capacite-line:last-child {
+  margin-bottom: 0;
+}
+
+.postes-table status-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+  border: 1px solid;
+}
+
+.postes-table status-badge.disponible {
+  background: #ecfdf5;
+  color: #065f46;
+  border-color: #a7f3d0;
+}
+
+.postes-table status-badge.occupe {
+  background: #fef2f2;
+  color: #991b1b;
+  border-color: #fecaca;
+}
+
+.postes-table status-badge.maintenance {
+  background: #fffbeb;
+  color: #92400e;
+  border-color: #fed7aa;
+}
+
+.postes-table status-badge.indisponible {
+  background: #f9fafb;
+  color: #374151;
+  border-color: #d1d5db;
+}
+
+.postes-table progress-bar {
+  width: 100%;
+  height: 3px;
+  background: #e5e7eb;
+  border-radius: 2px;
+  margin-top: 6px;
+  overflow: hidden;
+}
+
+.postes-table progress-fill {
+  height: 100%;
+  background: #3b82f6;
+  border-radius: 2px;
+  transition: width 0.3s ease;
+}
+
+.postes-table details-btn {
+  display: none;
+  background: #f3f4f6;
+  color: #374151;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  padding: 8px 12px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.postes-table details-btn:hover {
+  background: #e5e7eb;
+  border-color: #9ca3af;
+}
+
+.postes-table details-btn:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.3);
+}
+
+.postes-table details-icon {
+  width: 16px;
+  height: 16px;
+  margin-right: 6px;
+}
+
+.postes-table empty-state {
+  padding: 48px 32px;
+  text-align: center;
+}
+
+.postes-table empty-icon {
+  width: 64px;
+  height: 64px;
+  color: #9ca3af;
+  margin: 0 auto 16px;
+}
+
+.postes-table empty-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #111827;
+  margin: 0 0 8px 0;
+}
+
+.postes-table empty-message {
+  color: #6b7280;
+  margin: 0 0 24px 0;
+  max-width: 400px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.postes-table error-state {
+  padding: 48px 32px;
+  text-align: center;
+}
+
+.postes-table error-icon {
+  width: 64px;
+  height: 64px;
+  color: #ef4444;
+  margin: 0 auto 16px;
+}
+
+.postes-table error-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #111827;
+  margin: 0 0 8px 0;
+}
+
+.postes-table error-message {
+  color: #6b7280;
+  margin: 0 0 24px 0;
+  max-width: 400px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.postes-table loading-state {
+  padding: 48px 32px;
+  text-align: center;
+}
+
+.postes-table loading-icon {
+  width: 64px;
+  height: 64px;
+  color: #3b82f6;
+  margin: 0 auto 16px;
+  animation: spin 1s linear infinite;
+}
+
+.postes-table loading-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #111827;
+  margin: 0 0 8px 0;
+}
+
+.postes-table loading-message {
+  color: #6b7280;
+  margin: 0;
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+/* Responsive Design */
+@media (max-width: 1023px) {
+  .postes-table th.profondeur,
+  .postes-table td.profondeur {
+    display: none;
+  }
+}
+
+@media (max-width: 639px) {
+  .postes-table-container {
+    margin: 16px 0;
+  }
+  
+  .postes-table th.longueur,
+  .postes-table td.longueur,
+  .postes-table th.largeur,
+  .postes-table td.largeur,
+  .postes-table th.profondeur,
+  .postes-table td.profondeur,
+  .postes-table th.capacite,
+  .postes-table td.capacite {
+    display: none;
+  }
+  
+  .postes-table details-btn {
+    display: inline-flex;
+  }
+}
+
+/* Accessibility */
+.postes-table th:focus {
+  outline: 2px solid #3b82f6;
+  outline-offset: -2px;
+}
+
+.postes-table th:focus-visible {
+  outline: 2px solid #3b82f6;
+  outline-offset: -2px;
+}
+
+.postes-table tbody tr:focus-within {
+  outline: 2px solid #3b82f6;
+  outline-offset: -2px;
+}
+
+/* Print styles */
+@media print {
+  .postes-table-container {
+    box-shadow: none;
+    border: 1px solid #000;
+  }
+  
+  .postes-table th {
+    background: #f0f0f0 !important;
+    color: #000 !important;
+  }
+}
+
+/* Badge état (pilule avec bordure visible) */
+.etat-badge {
+	display: inline-block;
+	padding: 4px 10px;
+	font-size: 12px;
+	line-height: 1;
+	border-radius: 9999px;
+	border: 1px solid #d1d5db; /* gris par défaut pour garantir le cadre */
+	background: #f9fafb;
+	color: #374151;
+	white-space: nowrap;
+}
+
+/* Variantes sémantiques (couleurs) */
+.etat-badge.utilise {
+	border-color: #fb923c;
+	background: #fff7ed;
+	color: #9a3412;
+}
+
+.etat-badge.non-utilise {
+	border-color: #86efac;
+	background: #f0fdf4;
+	color: #166534;
+}
+
+.etat-badge.en-maintenance {
+	border-color: #fecaca;
+	background: #fef2f2;
+	color: #991b1b;
+}
